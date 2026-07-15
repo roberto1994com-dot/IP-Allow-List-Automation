@@ -31,12 +31,11 @@ This type of automation is commonly used to simplify repetitive administrative t
 
 - Python
 - File Handling
-- Lists
-- Loops
-- Conditional Statements
-- String Methods
+- Data Processing
+- List Manipulation
 - Pathlib
-- Basic Error Handling
+- String Methods (split, join)
+- Exception Handling (try/except)
 
 ---
 
